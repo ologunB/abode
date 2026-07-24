@@ -180,6 +180,7 @@ Skip's supported subset.
 ## Credits & licence
 
 - **Code** — MIT, see [LICENSE](LICENSE). Swap the copyright holder if you fork it.
+  Asset notices are collected in [NOTICE](NOTICE).
 - **Fonts** — [Cormorant Garamond](https://github.com/google/fonts/tree/main/ofl/cormorantgaramond)
   and [Lora](https://github.com/google/fonts/tree/main/ofl/lora), both under the
   SIL Open Font License 1.1 and bundled with their licence texts in

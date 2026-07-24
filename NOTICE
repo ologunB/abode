@@ -1,0 +1,26 @@
+Abode — third-party and asset notices
+======================================
+
+The MIT licence in LICENSE covers the application source code only. The bundled
+assets below carry their own terms.
+
+Fonts (Abode/Resources/Fonts/)
+------------------------------
+- Cormorant Garamond — SIL Open Font License 1.1.
+  Licence text: Abode/Resources/Fonts/CormorantGaramond-OFL.txt
+- Lora — SIL Open Font License 1.1.
+  Licence text: Abode/Resources/Fonts/Lora-OFL.txt
+
+The OFL permits bundling and redistribution provided each licence text travels
+with its font, which is why the *-OFL.txt files sit alongside the .ttf files.
+
+Design (design/)
+----------------
+The design export "Abode Rental App.dc.html" and its assets were produced with
+Claude Design and are included as the reference the implementation was built
+against.
+
+Data
+----
+There is no affiliation with any real letting agency. Every listing, agent,
+name and figure in the app is sample data drawn from the design.

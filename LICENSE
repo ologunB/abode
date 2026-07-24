@@ -19,14 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-The MIT license above covers the application source code only.
-
-Bundled fonts in Abode/Resources/Fonts/ — Cormorant Garamond and Lora — are
-licensed under the SIL Open Font License 1.1, not MIT. Their license texts are
-CormorantGaramond-OFL.txt and Lora-OFL.txt in that directory.
-
-The design export under design/ (Abode Rental App.dc.html and its assets) was
-produced with Claude Design and is included as reference for the implementation.
