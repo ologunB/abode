@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Package.resolved
+
+# Claude Code — personal, per-machine settings (bypassPermissions etc.)
+.claude/settings.local.json
+
+# The raw design export lives unpacked in design/; the zip is redundant.
+Abode rental app design.zip
